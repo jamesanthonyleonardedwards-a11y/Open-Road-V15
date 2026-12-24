@@ -1,20 +1,20 @@
-Commercial City GLB Pack - 41 Free CC0 3D Models
+City Roads GLB Pack - 72 Free CC0 3D Models
 
-This is a GLB-ready convenience package based on City Kit Commercial / Kenney.
+This is a GLB-ready convenience package based on City Kit Roads / Kenney.
 
 Included:
-- 41 GLB files in models_glb/
+- 72 GLB files in models_glb/
 - Matching PNG reference renders in reference_png/ when available
 - MODEL_LIST.csv
 - Original Kenney license text
 - Source and license verification notes
 
 Intended use:
-manga city backgrounds, street scenes, shopping districts, office districts, illustration layouts, and urban scene blocking.
+city layouts, street scenes, manga background blocking, modern town maps, game prototypes, and Clip Studio Paint perspective reference.
 
 Source:
-- City Kit Commercial / Kenney
-- https://kenney.nl/assets/city-kit-commercial
+- City Kit Roads / Kenney
+- https://kenney.nl/assets/city-kit-roads
 - Creator: Kenney
 - License: Creative Commons Zero (CC0)
 - CC0: https://creativecommons.org/publicdomain/zero/1.0/
