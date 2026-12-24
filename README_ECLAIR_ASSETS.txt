@@ -1,20 +1,20 @@
-City Roads GLB Pack - 72 Free CC0 3D Models
+Car Kit GLB Pack - 50 Free CC0 3D Models
 
-This is a GLB-ready convenience package based on City Kit Roads / Kenney.
+This is a GLB-ready convenience package based on Car Kit / Kenney.
 
 Included:
-- 72 GLB files in models_glb/
+- 50 GLB files in models_glb/
 - Matching PNG reference renders in reference_png/ when available
 - MODEL_LIST.csv
 - Original Kenney license text
 - Source and license verification notes
 
 Intended use:
-city layouts, street scenes, manga background blocking, modern town maps, game prototypes, and Clip Studio Paint perspective reference.
+street scenes, parking lots, traffic backgrounds, vehicle props, accident scenes, game prototypes, and Clip Studio Paint background reference.
 
 Source:
-- City Kit Roads / Kenney
-- https://kenney.nl/assets/city-kit-roads
+- Car Kit / Kenney
+- https://kenney.nl/assets/car-kit
 - Creator: Kenney
 - License: Creative Commons Zero (CC0)
 - CC0: https://creativecommons.org/publicdomain/zero/1.0/
